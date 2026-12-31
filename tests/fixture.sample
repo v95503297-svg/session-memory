@@ -1,0 +1,13 @@
+{
+  "client": "Fiction",
+  "date": "2026-10-21",
+  "id": "example-three",
+  "title": "A pair of tickets",
+  "example": true,
+  "sources": [
+    {"name":"GPT","text":"[00:04] C: I did not buy the tickets.\n[00:12] P: Shall we check the date?"},
+    {"name":"Fathom","text":"C 00:05\nI did buy the tickets.\nP 00:13\nShall we check the date?"},
+    {"name":"Zoom","text":"WEBVTT\n\n00:00:03.500 --> 00:00:06.000\nC: I did buy the tickets.\n\n00:00:11.600 --> 00:00:15.000\nP: Shall we check the date?"}
+  ],
+  "summary":"The tickets have been bought."
+}

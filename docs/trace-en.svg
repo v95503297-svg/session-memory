@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 1200 516" aria-labelledby="title desc">
+<title id="title">One word changes the record</title><desc id="desc">Three transcripts  /  Three pairwise checks  /  One open question</desc>
+<rect width="1200" height="516" rx="24" fill="#123e3a"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#f8f8ee">
+<g stroke="#c7f49d" stroke-width="4.5" stroke-linecap="round" transform="translate(44 29)">
+<path d="M3 22V14M11 29V7M19 35V1M27 27V9M35 32V4M43 22V14"/></g>
+<text x="106" y="55" font-size="24" font-weight="bold">Session Memory</text>
+<text x="1150" y="54" text-anchor="end" fill="#caf2d2" font-size="16" letter-spacing="2">MEGAMOZG  /  01</text>
+<text x="44" y="127" font-size="53" font-family="Georgia, serif">One word changes the record</text>
+<text x="46" y="167" font-size="22" fill="#cae6db">Three transcripts  /  Three pairwise checks  /  One open question</text>
+<g fill="none" stroke-width="3" stroke="#83c2af"><path d="M750 245C852 245 776 339 878 339M750 433C852 433 776 339 878 339M750 339H878"/>
+<circle cx="829" cy="339" r="8" fill="#ddf5ad" stroke="#123e3a"/></g>
+<g transform="translate(45 205)">
+<rect width="712" height="80" rx="12" fill="#f4f7f2"/>
+<circle cx="27" cy="40" r="6" fill="#128461"/>
+<text x="46" y="36" fill="#173732" font-size="19" font-weight="bold">GPT</text>
+<text x="46" y="59" fill="#5e746b" font-size="15" font-family="monospace">00:42</text>
+<path d="M140 17V63" stroke="#d0e2d8"/>
+<rect x="215" y="22" width="39" height="35" rx="4" fill="#ffd181"/>
+<text x="166" y="48" font-size="23" fill="#173732" font-family="Georgia, serif">I am not ready to send the letter on Friday.</text>
+</g>
+<g transform="translate(45 299)">
+<rect width="712" height="80" rx="12" fill="#f4f7f2"/>
+<circle cx="27" cy="40" r="6" fill="#8a73c1"/>
+<text x="46" y="36" fill="#173732" font-size="19" font-weight="bold">Fathom</text>
+<text x="46" y="59" fill="#5e746b" font-size="15" font-family="monospace">00:43</text>
+<path d="M140 17V63" stroke="#d0e2d8"/>
+
+<text x="166" y="48" font-size="23" fill="#173732" font-family="Georgia, serif">I am ready to send the letter on Friday.</text>
+</g>
+<g transform="translate(45 393)">
+<rect width="712" height="80" rx="12" fill="#f4f7f2"/>
+<circle cx="27" cy="40" r="6" fill="#5486dc"/>
+<text x="46" y="36" fill="#173732" font-size="19" font-weight="bold">Zoom</text>
+<text x="46" y="59" fill="#5e746b" font-size="15" font-family="monospace">00:41</text>
+<path d="M140 17V63" stroke="#d0e2d8"/>
+
+<text x="166" y="48" font-size="23" fill="#173732" font-family="Georgia, serif">I am ready to send the letter on Friday.</text>
+</g>
+<rect x="876" y="238" width="280" height="202" rx="16" fill="#20544e"/>
+<text x="900" y="277" font-size="15" fill="#ffd595" letter-spacing="2" font-weight="bold">REVIEW  /  00:42</text>
+<text x="900" y="324" font-size="25" font-weight="600">Was the client</text>
+<text x="900" y="357" font-size="25" font-weight="600">ready to send it?</text>
+<path d="M900 380H1130" stroke="#528176"/>
+<text x="900" y="414" font-size="19" fill="#cff69e">Check the audio →</text>
+</g></svg>
